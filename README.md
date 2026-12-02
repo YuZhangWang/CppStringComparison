@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/24StringComparison` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppStringComparison`](https://github.com/YuZhangWang/CppStringComparison) |
-| 配套博客 | [String Comparison](https://yuzhang.wang/project-cpp-string-comparison/) |
+| 配套博客 | [String Comparison](https://yuzhang.wang/241-cpp-string-comparison/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ int MyStrcmp(char* P1, char* P2)
 
 ## 相关文章
 
-- 博客文章：[String Comparison](https://yuzhang.wang/project-cpp-string-comparison/)
+- 博客文章：[String Comparison](https://yuzhang.wang/241-cpp-string-comparison/)
 - GitHub 仓库：[CppStringComparison](https://github.com/YuZhangWang/CppStringComparison)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
